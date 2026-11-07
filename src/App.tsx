@@ -3,8 +3,9 @@ import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { Experience } from './components/Experience';
 import { Education } from './components/Education';
-import { Projects } from './components/Projects';
-import { Research } from './components/Research';
+// Projects and Research hidden for now
+// import { Projects } from './components/Projects';
+// import { Research } from './components/Research';
 import { Hobbies } from './components/Hobbies';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
@@ -23,8 +24,8 @@ function App() {
         <About />
         <Education />
         <Experience />
-        <Projects />
-        <Research />
+        {/* <Projects /> */}
+        {/* <Research /> */}
         <Hobbies />
         <Contact />
       </main>

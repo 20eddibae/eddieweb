@@ -8,8 +8,8 @@ export const Navigation: React.FC = () => {
     { id: 'about', label: 'About' },
     { id: 'education', label: 'Education' },
     { id: 'experience', label: 'Experience' },
-    { id: 'projects', label: 'Projects' },
-    { id: 'research', label: 'Research' },
+    // { id: 'projects', label: 'Projects' },
+    // { id: 'research', label: 'Research' },
     { id: 'hobbies', label: 'Hobbies' },
     { id: 'contact', label: 'Contact' },
   ], []);
